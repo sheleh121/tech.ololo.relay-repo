@@ -1,18 +1,18 @@
 Package: ololo-relay
-Version: 0.9.22
+Version: 0.9.23
 Architecture: amd64
 License: Proprietary
 Maintainer: ololo.tech <admin@ololo.tech>
-Installed-Size: 58453
+Installed-Size: 58905
 Recommends: libcap2-bin
 Homepage: https://repo.ololo.tech/relay/
 Priority: optional
 Section: net
-Filename: pool/main/o/ololo-relay/ololo-relay_0.9.22_amd64.deb
-Size: 24156290
-SHA256: a0576677aebe15a5e2710ad614033d95085ac36e95abeb1a7cd907e9df0eade9
-SHA1: 3da27cb1d4db7eee62f6c42a2d3691db3aaa4581
-MD5sum: 58adcffe7d11d37be6b2374c9b4327d5
+Filename: pool/main/o/ololo-relay/ololo-relay_0.9.23_amd64.deb
+Size: 24334018
+SHA256: bfb402f18d75650619297b104be77740fc75b16e8d6ed4dec7a6d0a5016acb64
+SHA1: 852149cfd8ddfaf675f7fb0e748467f47ca3e151
+MD5sum: 0085f65a4274e62458c05451f683d3ac
 Description: ololo-relay — distributed mesh relay node.
  Подробнее: https://repo.ololo.tech/relay/
 

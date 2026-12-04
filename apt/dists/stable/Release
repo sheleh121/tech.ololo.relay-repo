@@ -2,19 +2,19 @@ Origin: ololo.tech
 Label: ololo-relay
 Suite: stable
 Codename: stable
-Date: Fri, 04 Dec 2026 03:46:28 UTC
+Date: Fri, 04 Dec 2026 04:58:05 UTC
 Architectures: amd64
 Components: main
 Description: ololo-relay packages
 MD5Sum:
- b9da3a02f4060c0b896126e661e7854e 1343 main/binary-amd64/Packages
- 3ef7aff24314d055a46a5de8b03a406e 722 main/binary-amd64/Packages.gz
+ 64bb89d33e21a670ab1507e66820c3bd 1343 main/binary-amd64/Packages
+ bdd45311aa2272331532eb850cf86c37 726 main/binary-amd64/Packages.gz
  4c87713357924ed24dcf9c3988cdfeb3 124 main/binary-amd64/Release
 SHA1:
- 2863ddf0f167f95ba823d6305cf2f572ff3ccac9 1343 main/binary-amd64/Packages
- 7d8ad294acbf9c789f354fc8b58d611fba158684 722 main/binary-amd64/Packages.gz
+ 3419bf54dc09a87482f67772346a9d199e9f7a09 1343 main/binary-amd64/Packages
+ 8944c09d7cdde8e68523d6531b66b4f3c7f06a8d 726 main/binary-amd64/Packages.gz
  8ecbf8dfd0c8e4aa2c122099edfe8024c13b69fd 124 main/binary-amd64/Release
 SHA256:
- 6650ac15332398eb42e0ee757926cb0605d491b64dca9dd127b6f934ff64b341 1343 main/binary-amd64/Packages
- 7f1f0701d2fc57388471cc0a0716865c1d13e019dfb2cfdc037c8848ad5c0726 722 main/binary-amd64/Packages.gz
+ 16fc6cdebd5992780eed8db2621aa2212e8a87358a8e7fdce93664816d98533c 1343 main/binary-amd64/Packages
+ 592082bfe2a86268375df360fea495eddb4d05000dd07bfc8035a6629a243d57 726 main/binary-amd64/Packages.gz
  b06f4a167156c7c8cdc2c271611a8ee733916e57b1fa08f4c8e585aa559c0ff2 124 main/binary-amd64/Release
