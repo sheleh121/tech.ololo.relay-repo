@@ -17,22 +17,22 @@ Description: ololo-relay — distributed mesh relay node.
  Подробнее: https://repo.ololo.tech/relay/
 
 Package: ololo-relay-admin
-Version: 0.9.22
+Version: 0.9.24
 License: UNLICENSED
 Vendor: ololo.tech <admin@ololo.tech>
 Architecture: amd64
 Maintainer: ololo.tech <admin@ololo.tech>
-Installed-Size: 286508
+Installed-Size: 286530
 Depends: libgtk-3-0, libnss3, libxss1, libxtst6, libsecret-1-0, libasound2t64 | libasound2
 Recommends: libappindicator3-1
 Homepage: https://ololo.tech
 Priority: optional
 Section: default
-Filename: pool/main/o/ololo-relay-admin/ololo-relay-admin_0.9.22_amd64.deb
-Size: 101578060
-SHA256: 4795cc4953daed7329248d97429f0b9cfbcc9a712f3be0edd7955bcb7838bc5f
-SHA1: a2f8567567a826434f3b516b1ace4836c4f16da4
-MD5sum: 669c72441ea604cefb45eb76f52500a8
+Filename: pool/main/o/ololo-relay-admin/ololo-relay-admin_0.9.24_amd64.deb
+Size: 101572684
+SHA256: 0021b15b8c42cf39a4044a4c04447934e120d60db69519d4e9e6184bd2f75b84
+SHA1: bff40c4c70ccb78dfab78fb3c8a59f0f3698535a
+MD5sum: ea78edfc48c16c31f58303b85b4b43f8
 Description: Админка кластера ololo-relay
   Десктопная админка full-mesh релея ololo-relay
 
