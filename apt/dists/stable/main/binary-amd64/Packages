@@ -9,10 +9,10 @@ Homepage: https://repo.ololo.tech/relay/
 Priority: optional
 Section: net
 Filename: pool/main/o/ololo-relay/ololo-relay_0.9.22_amd64.deb
-Size: 24156280
-SHA256: e0857ec857e6d0816b9c37724e3ec34ccb7f4a62da034888897a2fdd1639caf2
-SHA1: 775c7bb7e8cfada342ee11dc66f5f285c2d4fdac
-MD5sum: a6f19de7949cd6d03d936a6d1f8ab0ac
+Size: 24156290
+SHA256: a0576677aebe15a5e2710ad614033d95085ac36e95abeb1a7cd907e9df0eade9
+SHA1: 3da27cb1d4db7eee62f6c42a2d3691db3aaa4581
+MD5sum: 58adcffe7d11d37be6b2374c9b4327d5
 Description: ololo-relay — distributed mesh relay node.
  Подробнее: https://repo.ololo.tech/relay/
 
