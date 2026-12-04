@@ -5,35 +5,35 @@ Origin: ololo.tech
 Label: ololo-relay
 Suite: stable
 Codename: stable
-Date: Wed, 18 Nov 2026 17:03:06 UTC
+Date: Fri, 04 Dec 2026 03:31:46 UTC
 Architectures: amd64
 Components: main
 Description: ololo-relay packages
 MD5Sum:
- 3e23cbf9948096b70aa93aa0b890010b 1343 main/binary-amd64/Packages
- ba534ed068ae2142abec54f88ce6ab0b 723 main/binary-amd64/Packages.gz
+ 72efeedd402739aa16ecd0741899a86b 1343 main/binary-amd64/Packages
+ b6a6c579e2f72174479bf13823bd0c05 726 main/binary-amd64/Packages.gz
  4c87713357924ed24dcf9c3988cdfeb3 124 main/binary-amd64/Release
 SHA1:
- 35f9fb817141e492c762194fd10f764dc9be6f22 1343 main/binary-amd64/Packages
- 05df27762229c8f02451ea41d1168885bf0007a9 723 main/binary-amd64/Packages.gz
+ 4c6040e0c291d9a273da6c2af8b288b43e278044 1343 main/binary-amd64/Packages
+ 9357b22aa8a3c3fc49c61b85ce071fbafe4a8ea5 726 main/binary-amd64/Packages.gz
  8ecbf8dfd0c8e4aa2c122099edfe8024c13b69fd 124 main/binary-amd64/Release
 SHA256:
- f84330392fc8a5639c2c6f83dd269d9ba552f1481dfce719f892255b5ebcef87 1343 main/binary-amd64/Packages
- 68d3ff0e913f6a22c124659c81b599f9aeafd6aee2b731cc751a7e1f4022635e 723 main/binary-amd64/Packages.gz
+ 84247f86ade79a94a010c12579c85920bd1262422781b2779c8b03513da7ff58 1343 main/binary-amd64/Packages
+ c1e10727467fce4401d8b23560a9ad392570a0db99385f6e53622f2ae55a4db8 726 main/binary-amd64/Packages.gz
  b06f4a167156c7c8cdc2c271611a8ee733916e57b1fa08f4c8e585aa559c0ff2 124 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEeZaIAMlj7mMkQ4raLoH54uRiHPIFAmr92koACgkQLoH54uRi
-HPLCLQ//akdbzKcfosTs7XQ6BbxMto70Qp2IoibDYzTBml70d0u/SnoYpoLVDzGD
-9BgBviNEyPrup8EPJ8IUGisZjKfH8VoAxyAXua4ynCplvXWuyjczbrymaqlT1Vfo
-M4KNXmuD3KQvEmTiR/9zntJarKAJETDVruyRVCywTyCQNMZ/7JrIkk8n4YAfUYaY
-M0OTS0qFxuybHJbKuWBAhXjGVg/fppMLMB8JzJa2PHS78mOg4DXpI9PzjTWTHWio
-ChOxueSVMWQ3cjOiDMK5CEUHxZ9mZwi0s6x2xd/xCFYRzM4UQSFyDJHrF3rizCNJ
-eWHjB8YZmL45bNobHzmk2oXIFLMbtrqujk3b3Caf5P4y4lYx5bwZePkE/58JGoGJ
-EnhlNRZmtqUU8/BwZ60cn+hWQXdOLGxzJ+6xbPO9dTeMxiW8ViKdUiUokxNBRKy5
-SBucXePD1/sGrQxWL14ez0TICE1FvzgKM8IC2Mzx72zdEwTv64nuvwb5ovk3ASTe
-D6t/HoiRW+okuZFYbZK3/fcaCgtfyGWcg81kl1ykEdFZVmU/iYxxGDefVDtGllOk
-4jv6ozj8fLKq1oaC7v/r0h023Vl+9a0CoWT+Pc5Mfzx2q1fo+hbzNC673dhNAstr
-F0JivHx30QUjXmmUO0Ky4nNyRJXbSBkOx+aougxvAE0yMhfvN0g=
-=GLsp
+iQIzBAEBCgAdFiEEeZaIAMlj7mMkQ4raLoH54uRiHPIFAmsSNCMACgkQLoH54uRi
+HPKwNBAAhORJLvAhcYGczgYDsErvzQIpGy4mkCX1qlQAPeXQad5CblEHofRIuuOj
+M7Fij/2k82Me8apiH9MAlDMeNdk/1qeU3FJuqg6sQMPVJSdzKTaPSHocuBP33BDB
++J+FZ1eDunH+NrKakWQfc3uzc3x4/b+QetDn9QEjkope2VZBTkOT6kD/M/h/zH/V
+dOeBacOtOZZGePnMiiNIkPhKhF8j43kS7F6NIB31mmu4y0xLrHz9Ag4CQPvXgAXi
+6kMHeEZtXntuN51E4xTfGTK3EVx9uf3Ob4+Tsfw4TV9HrRa8GMR2rQzlp4ugnGoh
+wFPxD22VYVMpnVw47j0doqRxyt/rB+MeEpO+cAXuyDvq5SWS+d5MK9pD46keDOE6
+ZR6MKbYQ01GqXoj3knBYcQPLT96f+yabFTcmK4fbSBvW8hVo2UiXZ/War6pnAszj
+htUlE2sbDqAlV8cNVnu+Xx1jDlQ1yH8xozmeMXbuHS8qEn2cOj7Fyn3YYpf8jLWx
+NkzqzfNJrZVtIaVdPt7MtzC7iZQl6dBLNpchD4P/lUTYNBUmnJ8ZBL7sl8XLbd59
+adu+IS0Z8I5tVEoQIkSonKEdlrbefs240TmGWT24kKHOWZyPVginsND6OG+41i4q
+vw5uFzAQi8XoQsWFngpapL246TzjBbowfXKxI/POIqrrCXo1/SQ=
+=H+E3
 -----END PGP SIGNATURE-----
